@@ -1,3 +1,5 @@
+alert("ComicFlow actualizado");
+
 const button = document.getElementById("openButton");
 const file = document.getElementById("comicFile");
 
